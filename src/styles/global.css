@@ -6,6 +6,10 @@
 
 @import url("https://fonts.googleapis.com/css2?family=Prata&display=swap");
 
+::selection {
+  background-color: #dcd9f2;
+}
+
 .serif-font {
   font-family: "Prata", serif;
 }

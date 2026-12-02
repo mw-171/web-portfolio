@@ -154,7 +154,7 @@ export default function About() {
                           <span className="hidden lg:inline">----</span>[{" "}
                           <a
                             href="/me?from=about"
-                            className="hover:border-b-2 hover:text-violet-300 hover:border-violet-200 scissor-cursor"
+                            className="hover:border-b-2 hover:text-[#887ed3] hover:border-[#dcd9f2] scissor-cursor"
                           >
                             cut here
                           </a>{" "}
