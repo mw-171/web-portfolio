@@ -1,12 +1,21 @@
 import Breadcrumb from "../components/Breadcrumb";
 import { useRouter } from "next/router";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faGithub } from "@fortawesome/free-brands-svg-icons";
+import { faGithub, faXTwitter } from "@fortawesome/free-brands-svg-icons";
 import { faArrowUpRightFromSquare } from "@fortawesome/free-solid-svg-icons";
 import { SmoothNextImage } from "../components/SmoothImage";
 import { Reveal, revealProps } from "../components/Reveal";
 
 const projects = [
+  {
+    id: 6,
+    title: "Roze",
+    src: "roze.jpeg",
+    caption: "Launch website",
+    description: "The agent you don’t have to prompt",
+    website: "https://roze.ai/",
+    x: "https://x.com/meganwu_/status/2125643202858479889",
+  },
   {
     id: 1,
     title: "Hack the North",
@@ -121,6 +130,19 @@ export default function Portfolio() {
                           >
                             <FontAwesomeIcon
                               icon={faGithub}
+                              className="text-gray-300 hover:text-white text-sm"
+                            />
+                          </a>
+                        ) : null}
+                        {"x" in project && project.x ? (
+                          <a
+                            href={project.x}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`${project.title} on X`}
+                          >
+                            <FontAwesomeIcon
+                              icon={faXTwitter}
                               className="text-gray-300 hover:text-white text-sm"
                             />
                           </a>
