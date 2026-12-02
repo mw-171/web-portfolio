@@ -8,6 +8,14 @@ import { Reveal, revealProps } from "../components/Reveal";
 
 const projects = [
   {
+    id: 6,
+    title: "Roze",
+    src: "roze.jpeg",
+    caption: "The agent you don’t have to prompt",
+    description: "Roze asks. You tap. It’s handled.",
+    website: "https://roze.ai/",
+  },
+  {
     id: 1,
     title: "Hack the North",
     src: "hackthenorthmockup.png",
